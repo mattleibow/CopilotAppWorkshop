@@ -6,14 +6,14 @@ In this lesson, you will:
 
 - install a Canvas extension.
 - connect the Canvas to the Space Quiz repository.
-- move an issue into active work.
-- inspect the session created from the issue.
+- move an issue into the Plan column.
+- review the planning activity in the Canvas session.
 
 ## Install the Repository Issues Kanban Canvas
 
 1. Browse the [Canvas extensions gallery][canvas-gallery].
 2. Open the [Repository Issues Kanban extension][kanban-extension].
-3. Select **Install in GitHub Copilot app** and approve the installation.
+3. Select **Open in Copilot app** and approve the installation.
 4. In the app, open **Customize**, then **Canvas**.
 5. Confirm that the extension is installed.
 
@@ -22,22 +22,22 @@ In this lesson, you will:
 1. Select **New session** for the Canvas.
 2. Choose the `space-quiz` project.
 3. Explore the issue board.
-4. Move an issue card into the active-work column.
-5. Open the automatically generated session.
-6. Confirm that the selected issue is available as session context.
+4. Move an issue card from Backlog into **Plan**.
+5. Review the planning activity in the Canvas session and the card's status.
+6. Review the resulting plan before starting implementation.
 
 ![Illustration of the Repository Issues Kanban Canvas with Backlog, Plan, Ready, and Implement lanes. Issue 13, Review screen, is being dragged from Backlog into the Plan lane, while issue 12, Per-question timer, remains in Backlog.](images/first-steps-app-canvas-kanban.svg)
 
-When you drop a card into a lane, the Canvas hands that issue to a new session with the issue already loaded.
+Moving a card into **Plan** asks the Canvas session to start planning that issue with a background agent. The agent can update the card and move it to **Ready** when the plan is complete. Moving a card does not automatically create a new project session.
 
 > [!NOTE]
-> The current Repository Issues Kanban extension moves cards with pointer-based drag and drop. If you cannot use that interaction, note the issue number on the board, open the issue from **Issues**, then select **New session**. This creates the same issue-grounded session without moving the card.
+> The current Repository Issues Kanban extension moves cards with pointer-based drag and drop. If you cannot use that interaction, note the issue number on the board, open the issue from **Issues**, then select **New session** and ask the agent to plan it. This alternative does not move the card.
 
 The Canvas provides a visual way to select and begin work while keeping the agent grounded in the issue.
 
 ## Summary and next steps
 
-You used a shared visual surface to start an agent session. Continue to [Lesson 12: Deploy the site with GitHub Pages][next-lesson].
+You used a shared visual surface to start planning an issue. Continue to [Lesson 12: Deploy the site with GitHub Pages][next-lesson].
 
 [canvas-gallery]: https://awesome-copilot.github.com/extensions/
 [kanban-extension]: https://awesome-copilot.github.com/extension/accessibility-kanban/

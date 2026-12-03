@@ -10,18 +10,15 @@ In this lesson, you will:
 
 ## Agree on the approach before any code changes
 
-1. Open a **second issue** from **Issues**, select **New session**, and use a new worktree from the default branch.
+1. Open a **second issue** that does not depend on the first from **Issues**, select **New session**, and use a new worktree from the default branch.
 2. In the session configuration, choose **Plan** instead of **Interactive** or **Autopilot**.
 3. Send the following prompt and let the agent investigate without changing files:
 
    ```plaintext
-   Plan how to implement this issue in the existing .NET 11 Blazor WebAssembly
-   quiz.
-   Investigate the project and list the Razor/C#/CSS files you would change.
-   Call out risks to quiz state, accessibility, and static GitHub Pages hosting.
-   Keep the template's project conventions and avoid adding a backend or UI
-   framework.
-   Include dotnet build and browser verification of the acceptance criteria.
+   Plan how to implement this issue in the existing quiz.
+   List the files you would change and risks to quiz state, accessibility,
+   and GitHub Pages hosting.
+   Include a build and browser verification of the acceptance criteria.
 
    Stop before making any edits.
    ```
@@ -30,7 +27,7 @@ In this lesson, you will:
 5. Approve the plan.
 6. When prompted, choose whether the session continues in **Interactive** or **Autopilot** mode.
 
-Let the session implement the approved plan, build the app, and verify the acceptance criteria in its own worktree's browser session, using an unused port as described in Lesson 6. This second issue is independent of the first, which has not been merged, so its worktree will not contain the first issue's changes.
+Let the session implement the approved plan, build the app, and verify the acceptance criteria in its own worktree's browser session, using an unused port as described in Lesson 6. The first issue has not been merged, so its changes will not be in this worktree.
 
 In the next lesson, return to the **first issue's session from Lesson 6** to create its pull request. You can apply the same review loop to this second session afterward.
 

@@ -7,7 +7,7 @@ You directed an agent through a complete development workflow, from an empty fol
 You:
 
 - created a local project in Interactive mode.
-- used the .NET CLI's default Blazor WebAssembly template and verified it before adapting it.
+- used the .NET CLI's default Blazor WebAssembly template.
 - built and refined a .NET 11 quiz in Razor/C# with live browser feedback.
 - inspected the session details and ran a browser-level smoke test.
 - captured project rules with `/init`.
@@ -15,9 +15,9 @@ You:
 - created a focused backlog.
 - implemented an issue in an isolated worktree and reviewed the diff.
 - planned a second issue before any code changed.
-- shipped an issue through pull request review and Agent Merge.
+- shipped an issue through pull request review and Agent Merge or a manual merge.
 - automated weekly issue triage.
-- followed a local session remotely.
+- optionally followed a local session remotely.
 - explored a shared Kanban Canvas.
 - published the Blazor static output to GitHub Pages and verified that the quiz worked under its repository path.
 

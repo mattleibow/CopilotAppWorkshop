@@ -29,29 +29,20 @@ Start a new worktree session from the updated default branch of `space-quiz`, af
 Prepare a GitHub Pages deployment for this .NET 11 Blazor WebAssembly repo.
 
 Create a GitHub Actions workflow that:
-- explicitly installs the .NET 11 SDK
-- runs this publish command:
-  dotnet publish SpaceQuiz.csproj --configuration Release \
-    --output publish -p:WasmBuildNative=false
-- uploads only publish/wwwroot (including _framework) with the official
-  Pages artifact action
-- deploys with the official Pages deployment action
-- deploys only from the default branch, never from an unmerged pull request
-- uses the required Pages permissions and environment, and minimal
-  permissions elsewhere
+- installs .NET 11 and runs:
+  dotnet publish SpaceQuiz.csproj -c Release -o publish -p:WasmBuildNative=false
+- uploads only publish/wwwroot, including _framework, and deploys with the
+  official GitHub Pages actions
+- deploys only from the default branch, using least-privilege permissions
 
-Set the published index.html base href to this repo's actual Pages path,
-with a trailing slash (normally /space-quiz/).
-Change the published HTML only; keep the source base href as /.
-Use relative asset URLs and keep the quiz at its single root route.
-Do not add a backend, AOT, a custom compression loader, or deep-link routing.
-Do not commit generated publish output, run it through Jekyll, or transform
-the hashed _framework files.
+Set the published index.html base href to this repo's Pages path, with a
+trailing slash (normally /space-quiz/). Keep the source base href as /.
+Use relative asset URLs and do not commit publish output or add AOT.
 
 Add a README with the app's dotnet build/run commands if one does not exist.
 Create a pull request and report its link and any required Pages settings
 or permissions.
-Do not merge, enable auto-merge, change Pages settings, or deploy.
+Do not merge, enable auto-merge, change Pages settings, or deploy yet.
 Stop and wait for my review.
 ```
 
@@ -72,6 +63,8 @@ For the Blazor-specific parts, check that:
 - Deployment targets the `github-pages` environment and the intended default branch. Any pull request build must not deploy.
 
 Direct Actions artifact deployment does not need a Jekyll build or a `.nojekyll` workaround. The important check is that `_framework` is present in the artifact. Keep the default uncompressed framework files; custom Brotli handling is outside this workshop.
+
+The quiz uses a single root route. A custom compression loader, backend, and deep-link routing are outside this exercise; the workflow should not transform the hashed `_framework` files.
 
 See the [official Blazor GitHub Pages guidance][blazor-pages] for background on base paths and static deployment.
 

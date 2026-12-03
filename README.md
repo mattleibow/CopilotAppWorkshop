@@ -2,7 +2,7 @@
 
 Take a beginner-friendly, hands-on tour of the GitHub Copilot app. You will build a colorful Space Quiz from an empty folder and take it through the complete development loop, from your first prompt to a reviewed pull request and a live GitHub Pages site.
 
-This adaptation keeps the original workshop's flow, prompts, and illustrations, but uses **ASP.NET Core standalone Blazor WebAssembly on .NET 11** instead of a single HTML file. Copilot starts with the default `dotnet new blazorwasm` template, verifies it works, and then adapts it into the quiz. The focus is still learning the Copilot app, not building a complex application.
+This adaptation keeps the original workshop's flow, prompts, and illustrations, but uses **ASP.NET Core standalone Blazor WebAssembly on .NET 11** instead of a single HTML file. Copilot starts with the default `dotnet new blazorwasm` template, adapts it into the quiz, and then verifies it works. The focus is still learning the Copilot app, not building a complex application.
 
 You need the GitHub Copilot app, a GitHub account with Copilot access, and the [.NET 11 SDK](https://dotnet.microsoft.com/download/dotnet/11.0). The quiz runs C# in the browser and publishes as static files; no backend, database, Node.js, or AOT workload is needed.
 
