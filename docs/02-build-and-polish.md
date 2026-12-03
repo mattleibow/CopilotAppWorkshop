@@ -15,13 +15,19 @@ In this lesson, you will:
 Send the following prompt in your `space-quiz` session:
 
 ```plaintext
-Create a .NET 11 Blazor WebAssembly app called SpaceQuiz in this folder,
-starting from the default blazorwasm template, and remove the sample pages.
-Make it a space exploration quiz with 10 questions, a progress bar, score
-counter, and colorful animated feedback (green for correct, red shake for
-wrong). Show a results screen with emoji reaction at the end. Center in a
-narrow column. Polished, sans-serif, 14-16px body, prefers-color-scheme. Run
-it and open it in the integrated browser.
+Create a .NET 11 Blazor WebAssembly app called SpaceQuiz in this folder.
+Start from the default blazorwasm template and remove the sample pages.
+
+Make it a space exploration quiz with:
+- 10 questions
+- a progress bar and score counter
+- colorful animated feedback (green for correct, red shake for wrong)
+- a results screen with an emoji reaction at the end
+
+Center it in a narrow column.
+Polished, sans-serif, 14-16px body, prefers-color-scheme.
+
+Run it and open it in the integrated browser.
 ```
 
 Starting from the template gives the agent a known-good project to modify instead of inventing one from scratch.
@@ -56,8 +62,8 @@ Notice the separation between Razor components, C# state, and CSS. Restore both 
 3. Send the following prompt:
 
    ```plaintext
-   Make the selected element feel more like a mission-control display. Keep it
-   accessible and preserve the existing light and dark themes.
+   Make the selected element feel more like a mission-control display.
+   Keep it accessible and preserve the existing light and dark themes.
    ```
 
 4. Watch the integrated browser refresh and verify the change.

@@ -16,13 +16,17 @@ In this lesson, you will:
 Send the following prompt:
 
 ```plaintext
-Initialize this folder as a Git repository. If there is no .gitignore, create
-the standard .NET one with dotnet new gitignore. Ensure bin, obj, and any local
-publish output are ignored and not staged; include the project, Razor/C#/CSS
-source, static source assets, and project instructions. Create an initial
-commit and create a new public GitHub repository named space-quiz in my
-account. Push the current branch and set it as the default branch. Refresh the
-project within this app so the GitHub project is linked.
+Initialize this folder as a Git repository.
+If there is no .gitignore, create the standard .NET one with
+dotnet new gitignore.
+Make sure bin, obj, and any local publish output are ignored and not staged.
+Include the project, Razor/C#/CSS source, static assets, and project
+instructions.
+
+Create an initial commit.
+Create a new public GitHub repository named space-quiz in my account.
+Push the current branch and set it as the default branch.
+Refresh the project within this app so the GitHub project is linked.
 ```
 
 After the agent finishes:

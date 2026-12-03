@@ -15,12 +15,15 @@ In this lesson, you will:
 3. Send the following prompt and let the agent investigate without changing files:
 
    ```plaintext
-   Plan how to implement this issue in the existing .NET 11 standalone Blazor
-   WebAssembly quiz. Investigate the project, list the Razor/C#/CSS files you
-   would change, and call out risks to quiz state, accessibility, and static
-   GitHub Pages hosting. Preserve the existing CLI-generated project conventions
-   and avoid adding a backend or UI framework. Include dotnet build and browser
-   verification of the acceptance criteria. Stop before making any edits.
+   Plan how to implement this issue in the existing .NET 11 Blazor WebAssembly
+   quiz.
+   Investigate the project and list the Razor/C#/CSS files you would change.
+   Call out risks to quiz state, accessibility, and static GitHub Pages hosting.
+   Keep the template's project conventions and avoid adding a backend or UI
+   framework.
+   Include dotnet build and browser verification of the acceptance criteria.
+
+   Stop before making any edits.
    ```
 
 4. Read the proposed plan and request changes if something is missing.
