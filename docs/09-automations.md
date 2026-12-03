@@ -19,7 +19,8 @@ Automations run the same prompt on a schedule, each in its own session, so an au
 3. Enter the following prompt:
 
    ```plaintext
-   Review the latest GitHub issues created and still open in the last week, and provide a summary table ranked by severity and priority.
+   Review the latest GitHub issues created and still open in the last week, and
+   provide a summary table ranked by severity and priority.
    ```
 
 4. Set the session mode to **Autopilot**.

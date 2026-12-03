@@ -35,7 +35,13 @@ Open **Issues**, review the three issues, and choose one that has clear value an
 5. Send the following prompt:
 
    ```plaintext
-   Implement this issue completely in the existing .NET 11 standalone Blazor WebAssembly quiz. Follow the project instructions and preserve the CLI-generated project conventions. Keep behavior in Razor/C# and do not add a backend or UI framework. Run dotnet build and test the issue's acceptance criteria in the integrated browser. Start the development server from this session's worktree, using an unused local port if needed, and verify that the browser is showing this worktree's app. Summarize the changes when finished.
+   Implement this issue completely in the existing .NET 11 standalone Blazor
+   WebAssembly quiz. Follow the project instructions and preserve the
+   CLI-generated project conventions. Keep behavior in Razor/C# and do not add a
+   backend or UI framework. Run dotnet build and test the issue's acceptance
+   criteria in the integrated browser. Start the development server from this
+   session's worktree, using an unused local port if needed, and verify that the
+   browser is showing this worktree's app. Summarize the changes when finished.
    ```
 
 The new worktree keeps this feature isolated from your default branch until you are ready to review and merge it.
