@@ -87,8 +87,8 @@ You verified the prerequisites and .NET 11 SDK, installed the app, chose a model
 [download-app]: https://gh.io/app
 [dotnet-download]: https://dotnet.microsoft.com/download/dotnet/11.0
 [active-models]: https://docs.github.com/copilot/reference/copilot-billing/models-and-pricing
-[review-lesson]: 8-review-loop.md
+[review-lesson]: 08-review-loop.md
 [code-review]: https://docs.github.com/copilot/concepts/agents/code-review
-[next-lesson]: 1-create-workspace.md
+[next-lesson]: 01-create-workspace.md
 
 [Overview](../README.md) | [Next: Create the workspace][next-lesson]

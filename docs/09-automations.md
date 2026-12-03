@@ -35,4 +35,4 @@ You created a reusable agent workflow that runs on a schedule. Continue to [Less
 
 [next-lesson]: 10-remote.md
 
-[Previous: Complete the review loop](8-review-loop.md) | [Overview](../README.md) | [Next: Continue a session remotely][next-lesson]
+[Previous: Complete the review loop](08-review-loop.md) | [Overview](../README.md) | [Next: Continue a session remotely][next-lesson]

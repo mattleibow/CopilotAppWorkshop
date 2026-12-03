@@ -61,6 +61,6 @@ Nothing has been written to Git yet. In the next lesson, you will run `/init cre
 
 You confirmed the session's project and usage details, then verified the quiz with a browser-level smoke test. Continue to [Lesson 4: Capture project instructions][next-lesson].
 
-[next-lesson]: 4-project-instructions.md
+[next-lesson]: 04-project-instructions.md
 
-[Previous: Build and polish](2-build-and-polish.md) | [Overview](../README.md) | [Next: Capture project instructions][next-lesson]
+[Previous: Build and polish](02-build-and-polish.md) | [Overview](../README.md) | [Next: Capture project instructions][next-lesson]

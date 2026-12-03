@@ -78,6 +78,6 @@ If you want to continue experimenting, ask the agent to:
 
 You scaffolded a standard Blazor WebAssembly project, then built, inspected, and refined the Space Quiz. Continue to [Lesson 3: Inspect the session and test the quiz][next-lesson].
 
-[next-lesson]: 3-inspect-and-test.md
+[next-lesson]: 03-inspect-and-test.md
 
-[Previous: Create the workspace](1-create-workspace.md) | [Overview](../README.md) | [Next: Inspect and test][next-lesson]
+[Previous: Create the workspace](01-create-workspace.md) | [Overview](../README.md) | [Next: Inspect and test][next-lesson]

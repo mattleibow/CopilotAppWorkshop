@@ -60,6 +60,6 @@ Keep this first issue's session available. It is not merged yet; Lesson 8 will t
 
 You created a backlog, implemented one issue in an isolated session, and reviewed the diff. Continue to [Lesson 7: Plan before you edit][next-lesson].
 
-[next-lesson]: 7-plan-mode.md
+[next-lesson]: 07-plan-mode.md
 
-[Previous: Publish the project](5-publish.md) | [Overview](../README.md) | [Next: Plan before you edit][next-lesson]
+[Previous: Publish the project](05-publish.md) | [Overview](../README.md) | [Next: Plan before you edit][next-lesson]

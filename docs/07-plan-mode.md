@@ -35,6 +35,6 @@ In the next lesson, return to the **first issue's session from Lesson 6** to cre
 
 You agreed on an approach with the agent before it wrote any code. Continue to [Lesson 8: Complete the Copilot review loop][next-lesson].
 
-[next-lesson]: 8-review-loop.md
+[next-lesson]: 08-review-loop.md
 
-[Previous: Work with issues and sessions](6-issues-and-sessions.md) | [Overview](../README.md) | [Next: Complete the review loop][next-lesson]
+[Previous: Work with issues and sessions](06-issues-and-sessions.md) | [Overview](../README.md) | [Next: Complete the review loop][next-lesson]

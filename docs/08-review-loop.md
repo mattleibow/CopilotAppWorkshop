@@ -45,6 +45,6 @@ Repeat this review loop for the second issue when you are ready. If merging the 
 You completed the development loop from issue to reviewed and merged pull request. Continue to [Lesson 9: Automate issue triage][next-lesson].
 
 [code-review]: https://docs.github.com/copilot/concepts/agents/code-review
-[next-lesson]: 9-automations.md
+[next-lesson]: 09-automations.md
 
-[Previous: Plan before you edit](7-plan-mode.md) | [Overview](../README.md) | [Next: Automate issue triage][next-lesson]
+[Previous: Plan before you edit](07-plan-mode.md) | [Overview](../README.md) | [Next: Automate issue triage][next-lesson]

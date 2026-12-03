@@ -28,4 +28,4 @@ You made a local session available from another device. Continue to [Lesson 11: 
 
 [next-lesson]: 11-canvas.md
 
-[Previous: Automate issue triage](9-automations.md) | [Overview](../README.md) | [Next: Explore a Canvas][next-lesson]
+[Previous: Automate issue triage](09-automations.md) | [Overview](../README.md) | [Next: Explore a Canvas][next-lesson]

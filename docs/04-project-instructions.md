@@ -39,6 +39,6 @@ The instructions file is not only for facts about the project. Add the specifics
 
 Your project now has agent instructions grounded in real code. Continue to [Lesson 5: Publish the project][next-lesson].
 
-[next-lesson]: 5-publish.md
+[next-lesson]: 05-publish.md
 
-[Previous: Inspect and test](3-inspect-and-test.md) | [Overview](../README.md) | [Next: Publish the project][next-lesson]
+[Previous: Inspect and test](03-inspect-and-test.md) | [Overview](../README.md) | [Next: Publish the project][next-lesson]

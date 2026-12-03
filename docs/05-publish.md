@@ -32,6 +32,6 @@ This publishes your quiz's source repository, not a live website. You will confi
 
 Your project is now a GitHub repository. Continue to [Lesson 6: Work with issues and sessions][next-lesson].
 
-[next-lesson]: 6-issues-and-sessions.md
+[next-lesson]: 06-issues-and-sessions.md
 
-[Previous: Capture project instructions](4-project-instructions.md) | [Overview](../README.md) | [Next: Work with issues and sessions][next-lesson]
+[Previous: Capture project instructions](04-project-instructions.md) | [Overview](../README.md) | [Next: Work with issues and sessions][next-lesson]

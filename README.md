@@ -13,16 +13,16 @@ You need the GitHub Copilot app, a GitHub account with Copilot access, and the [
 
 The original numbering is preserved: there are 14 lessons, numbered 0 through 13.
 
-- [0. Prerequisites and setup](docs/0-prerequisites.md): Verify prerequisites, install the app and .NET SDK, choose a model, and explore the workspace.
-- [1. Create the workspace](docs/1-create-workspace.md): Start an Interactive session in an empty local folder.
-- [2. Build and polish](docs/2-build-and-polish.md): Scaffold the default Blazor WebAssembly template, build the quiz, and refine it in the integrated browser.
-- [3. Inspect and test](docs/3-inspect-and-test.md): Review session details, build the app, and run a browser-level smoke test.
-- [4. Capture project instructions](docs/4-project-instructions.md): Generate and tailor agent instructions with `/init`.
-- [5. Publish the project](docs/5-publish.md): Create a public GitHub repository from your local project.
-- [6. Work with issues and sessions](docs/6-issues-and-sessions.md): Create a backlog, implement one issue in an isolated worktree, and review the diff.
-- [7. Plan before you edit](docs/7-plan-mode.md): Use Plan mode to agree on an approach for a second issue.
-- [8. Complete the review loop](docs/8-review-loop.md): Open a pull request, address review feedback, and merge.
-- [9. Automate issue triage](docs/9-automations.md): Schedule and run a weekly issue-triage automation.
+- [0. Prerequisites and setup](docs/00-prerequisites.md): Verify prerequisites, install the app and .NET SDK, choose a model, and explore the workspace.
+- [1. Create the workspace](docs/01-create-workspace.md): Start an Interactive session in an empty local folder.
+- [2. Build and polish](docs/02-build-and-polish.md): Scaffold the default Blazor WebAssembly template, build the quiz, and refine it in the integrated browser.
+- [3. Inspect and test](docs/03-inspect-and-test.md): Review session details, build the app, and run a browser-level smoke test.
+- [4. Capture project instructions](docs/04-project-instructions.md): Generate and tailor agent instructions with `/init`.
+- [5. Publish the project](docs/05-publish.md): Create a public GitHub repository from your local project.
+- [6. Work with issues and sessions](docs/06-issues-and-sessions.md): Create a backlog, implement one issue in an isolated worktree, and review the diff.
+- [7. Plan before you edit](docs/07-plan-mode.md): Use Plan mode to agree on an approach for a second issue.
+- [8. Complete the review loop](docs/08-review-loop.md): Open a pull request, address review feedback, and merge.
+- [9. Automate issue triage](docs/09-automations.md): Schedule and run a weekly issue-triage automation.
 - [10. Continue a session remotely](docs/10-remote.md) (optional): Follow an in-progress local session with `/remote`.
 - [11. Explore a Canvas](docs/11-canvas.md): Start work from a Repository Issues Kanban Canvas.
 - [12. Deploy with GitHub Pages](docs/12-deploy-pages.md): Review a .NET publish-and-deploy workflow, merge it, and verify the live site.
@@ -30,7 +30,7 @@ The original numbering is preserved: there are 14 lessons, numbered 0 through 13
 
 ## Get started
 
-[Start with Lesson 0: Prerequisites and setup](docs/0-prerequisites.md).
+[Start with Lesson 0: Prerequisites and setup](docs/00-prerequisites.md).
 
 ## Attribution and reuse
 
