@@ -14,7 +14,10 @@ In this lesson, you will:
 Send the following prompt:
 
 ```plaintext
-Review the space quiz and suggest three focused feature ideas that could each be completed in a short session. Create a separate GitHub issue for each idea with a clear title, user-focused description, and acceptance criteria. Do not implement them yet.
+Review the space quiz and suggest three focused feature ideas that could each
+be completed in a short session. Create a separate GitHub issue for each idea
+with a clear title, user-focused description, and acceptance criteria. Do not
+implement them yet.
 ```
 
 Open **Issues**, review the three issues, and choose one that has clear value and a manageable scope.

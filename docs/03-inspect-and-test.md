@@ -46,7 +46,15 @@ Check **Context** as the session grows. As it fills, the agent has less room for
 The integrated browser is a real browser, so the agent can drive the quiz and verify its behavior. A successful build alone does not prove that the quiz works. Send the following prompt:
 
 ```plaintext
-Run dotnet build for SpaceQuiz.csproj, then run a browser-level smoke test for the quiz in the integrated browser. If the development server is not running, start it with dotnet run --launch-profile http from this project folder and use the actual localhost URL it prints. Check keyboard navigation, progress, score updates, correct and incorrect feedback, and the results screen after all 10 questions. Confirm that one question cannot award points more than once. Fix any failures, then rebuild and repeat the affected checks. Report what actually passed; if browser testing is unavailable, say so and provide the checks I must do manually.
+Run dotnet build for SpaceQuiz.csproj, then run a browser-level smoke test for
+the quiz in the integrated browser. If the development server is not running,
+start it with dotnet run --launch-profile http from this project folder and use
+the actual localhost URL it prints. Check keyboard navigation, progress, score
+updates, correct and incorrect feedback, and the results screen after all 10
+questions. Confirm that one question cannot award points more than once. Fix
+any failures, then rebuild and repeat the affected checks. Report what actually
+passed; if browser testing is unavailable, say so and provide the checks I must
+do manually.
 ```
 
 1. Watch the integrated browser as the agent runs through the questions.

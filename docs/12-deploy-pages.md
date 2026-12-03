@@ -26,13 +26,32 @@ For this workshop, publish with `-p:WasmBuildNative=false`. This skips optional 
 Start a new worktree session from the updated default branch of `space-quiz`, after merging the features you want to publish. Send this prompt:
 
 ```plaintext
-Prepare a GitHub Pages deployment for this .NET 11 standalone Blazor WebAssembly repository. Create a GitHub Actions workflow that explicitly installs the .NET 11 SDK, runs dotnet publish SpaceQuiz.csproj --configuration Release --output publish -p:WasmBuildNative=false, and uploads only publish/wwwroot with the official Pages artifact action before deploying with the official Pages deployment action. Include the _framework assets and keep generated publish output ignored by Git.
+Prepare a GitHub Pages deployment for this .NET 11 standalone Blazor WebAssembly
+repository. Create a GitHub Actions workflow that explicitly installs the .NET
+11 SDK and runs this publish command:
+dotnet publish SpaceQuiz.csproj --configuration Release \
+  --output publish -p:WasmBuildNative=false
 
-Configure the published index.html base href for this repository's actual Pages path, with a trailing slash (normally /space-quiz/). Adjust the published HTML only; keep the source's local development base href as /. Use relative asset URLs. Keep the quiz at its single root route; do not introduce a backend, AOT, custom compression loader, or unnecessary deep-link routing.
+Upload only publish/wwwroot with the official Pages artifact action before
+deploying with the official Pages deployment action. Include the _framework
+assets and keep generated publish output ignored by Git.
 
-Deploy only after changes reach the actual default branch, not from an unmerged pull request. Use the required Pages permissions and environment, with minimal permissions elsewhere. Publish artifacts directly through Actions rather than committing generated assets or running them through Jekyll; preserve the _framework folder and do not transform hashed framework files.
+Configure the published index.html base href for this repository's actual Pages
+path, with a trailing slash (normally /space-quiz/). Adjust the published HTML
+only; keep the source's local development base href as /. Use relative asset
+URLs. Keep the quiz at its single root route; do not introduce a backend, AOT,
+custom compression loader, or unnecessary deep-link routing.
 
-Add a README describing the app and its dotnet build/run commands if one does not already exist. Create a pull request with these changes and report its link and any required Pages settings or permissions. Do not merge, enable auto-merge, change Pages settings, or deploy. Stop and wait for my review.
+Deploy only after changes reach the actual default branch, not from an unmerged
+pull request. Use the required Pages permissions and environment, with minimal
+permissions elsewhere. Publish artifacts directly through Actions rather than
+committing generated assets or running them through Jekyll; preserve the
+_framework folder and do not transform hashed framework files.
+
+Add a README describing the app and its dotnet build/run commands if one does
+not already exist. Create a pull request with these changes and report its link
+and any required Pages settings or permissions. Do not merge, enable
+auto-merge, change Pages settings, or deploy. Stop and wait for my review.
 ```
 
 ## Review the workflow and pull request
@@ -63,7 +82,12 @@ See the [official Blazor GitHub Pages guidance][blazor-pages] for background on 
 Replace `<PR_NUMBER>` with the number of the pull request you reviewed, then send this separate prompt:
 
 ```plaintext
-I have reviewed pull request <PR_NUMBER> in this repository and authorize its merge and deployment. Enable GitHub Pages using GitHub Actions, merge that pull request only after required checks pass, and monitor the deployment until it succeeds. Report the final URL of the live website. If you lack permission to enable Pages or merge, tell me exactly what I need to approve or do; do not report success until the site is live.
+I have reviewed pull request <PR_NUMBER> in this repository and authorize its
+merge and deployment. Enable GitHub Pages using GitHub Actions, merge that pull
+request only after required checks pass, and monitor the deployment until it
+succeeds. Report the final URL of the live website. If you lack permission to
+enable Pages or merge, tell me exactly what I need to approve or do; do not
+report success until the site is live.
 ```
 
 ![Three-stage diagram: a merged space-quiz pull request; a successful GitHub Actions Deploy website run with Build website, Upload artifact, and Deploy to Pages steps; and the live Space Quiz at yourname.github.io/space-quiz/.](images/first-steps-app-pages-deploy.svg)
