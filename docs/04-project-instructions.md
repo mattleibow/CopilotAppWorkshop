@@ -13,13 +13,13 @@ In this lesson, you will:
 Include a prompt after `/init`. Submitting the command on its own can produce `Command input required`.
 
 1. Run `/init create simple rules for the project` in the app session.
-2. Review the generated agent instructions file before accepting it.
+2. Review the generated agent instructions file (usually `.github/copilot-instructions.md`) before accepting it.
 3. Trim it to guidance that reflects the actual Blazor project: .NET 11, Razor/C# behavior, accessible, built, and browser-tested.
 
 Keep the useful project-specific facts:
 
 - This is a standalone Blazor WebAssembly app targeting `net11.0`, scaffolded with the default .NET CLI template. Preserve its framework-generated project and hosting conventions.
-- Keep quiz logic in Razor/C# and styling in CSS. Template-provided Bootstrap is fine; avoid adding UI frameworks, a backend, authentication, or a database.
+- Keep quiz logic in Razor/C# and styling in CSS. Avoid adding UI frameworks or extra packages, a backend, authentication, or a database. If the agent removed the template's Bootstrap, record that so later sessions don't bring it back.
 - Keep keyboard access, visible focus, light/dark themes, and reduced-motion support.
 - Use `dotnet build` and `dotnet run --launch-profile http` from the project folder, then verify changed behavior in the browser.
 - Keep the app suitable for static hosting under a GitHub Pages repository path, using relative asset URLs.

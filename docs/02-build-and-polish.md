@@ -49,6 +49,7 @@ Collapse the left sidebar and the right-side browser panel, then review the gene
 
 - `SpaceQuiz.csproj` targets `net11.0` and uses the Blazor WebAssembly SDK.
 - `Program.cs` sets up the WebAssembly host and root component.
+- `App.razor` and `Layout/MainLayout.razor` provide routing and the page shell. The agent may have removed the template's navigation menu, Bootstrap, and sample data.
 - `Pages/Home.razor` contains the quiz's UI and C# behavior, possibly using small components or C# types the agent added.
 - `wwwroot/css/app.css` and any `.razor.css` files style the app.
 - `wwwroot/index.html` is the host document that loads Blazor, not a place to implement the quiz in JavaScript.
